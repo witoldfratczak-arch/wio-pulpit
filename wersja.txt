@@ -1,4 +1,4 @@
-wersja=1
-rozmiar=216180
-sha256=f0091b780f9041d94491fdeb0376ea7e2e5ae61acc3e18ff9b758105b0c0b950
-opis=Pierwsza wersja z aktualizacja przez GitHub
+wersja=2
+rozmiar=216436
+sha256=74e08d312778bdbfe5417a7470d413ec4f5bdfd4f00ee0cc49a974974cfc51f4
+opis=Aktualizacja z ekranu Wio, dluzsze komunikaty
